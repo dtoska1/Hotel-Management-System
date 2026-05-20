@@ -19,7 +19,14 @@
       "PowerShell(cmd /c \"dir \"\"C:\\\\Users\\\\USER\\\\Desktop\\\\HMS_CEN302_GR-A-2\\\\Source Code\\\\\"\"\")",
       "PowerShell(sc.exe query \"postgresql-18\" 2>&1)",
       "PowerShell(sc.exe qc \"postgresql-18\" 2>&1)",
-      "PowerShell(Invoke-WebRequest -Uri \"http://localhost:3000/api\" -UseBasicParsing)"
+      "PowerShell(Invoke-WebRequest -Uri \"http://localhost:3000/api\" -UseBasicParsing)",
+      "Bash(start \"c:\\\\Users\\\\USER\\\\Desktop\\\\HMS_CEN302_GR-A-2\\\\Source Code\\\\frontend\\\\index.html\")",
+      "PowerShell(Invoke-Item \"c:\\\\Users\\\\USER\\\\Desktop\\\\HMS_CEN302_GR-A-2\\\\Source Code\\\\frontend\\\\index.html\")",
+      "Bash(npm --version)",
+      "Bash(psql --version)",
+      "PowerShell(netstat *)",
+      "Bash(netstat -ano)",
+      "PowerShell(Get-NetTCPConnection *)"
     ]
   }
 }

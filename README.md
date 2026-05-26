@@ -1,4 +1,4 @@
-# HMS_CEN302_GR-A-2
+# Hotel Management System
 
 📌 Hotel Management System (HMS)
 
